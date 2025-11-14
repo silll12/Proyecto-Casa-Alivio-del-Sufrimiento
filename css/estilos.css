@@ -1,0 +1,244 @@
+.btn-primary{
+    background-color: #121956;
+    border-color: #121956;
+}
+.btn-primary:hover{
+    background-color: #2096d8;
+    border-color: #2096d8;
+}
+.btn-secondary:hover{
+    background-color: #121956;
+    border-color: #121956;
+}
+.btn-secondary{
+    background-color: #2096d8;
+    border-color: #2096d8;
+}
+input.form-control{
+    border-color: #121956;
+    border-width: 2px;
+}
+input.form-control:focus{
+    border-color: #2096d8;
+    box-shadow: 0 0 5px #2096d8;
+}
+input.form-check-input{
+    border-color: #121956;
+    border-width: 2px;
+}
+.errorInput{
+    border: 2px solid red;
+    background-color: #ffe6e6;
+}
+.errorMensaje{
+    color: red;
+    font-size: 0.9em;
+    margin-top: 4px;
+}
+.form .column{
+    display: flex;
+    column-gap: 15px;
+}
+#tituloFormulario{
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 30px;
+    max-width: 800px;
+    box-sizing: border-box;
+}
+h1, h2, h4, h5{
+    text-align: center
+}
+#instrucciones{
+    width: 100%;
+    margin: 20px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px #0000001a;
+    max-width: 600px;
+    box-sizing: border-box;
+}
+.textoErrorRadio{
+    color: red;
+    font-size: 0.9em;
+    margin-top: 4px;
+}
+#contenidoFormulario{
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 50px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+}
+#escudoIPN{
+    float: left;
+    margin-top: 15px;
+}
+#escudoESCOM{
+    float: right;
+    margin-top: 15px;
+}
+.navbar-brand img{
+    height: 50px;
+}
+.carousel-inner img{
+    height: 100%;
+    object-fit: cover;
+}
+.navbar-custom{
+    background-color: #c6ced3;
+    color: #121956;
+    font-weight: bold;
+}
+.navbar-custom .nav-link{
+    color: #121956;
+}
+.navbar-custom .nav-link:hover{
+    color: #121956;
+}
+.NoticiasBottom{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+.card-img-top{
+    height: 400px;
+    object-fit: cover;
+    width: 100%;
+}
+.Los{
+    overflow: hidden;
+}
+.Los img{
+    width: 100%;
+    display: block;
+}
+.contenidoNoticia{
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #00000099;
+    color: #ffffff;
+    opacity: 0;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    box-sizing: border-box;
+    transition: opacity 0.3s ease-in-out;
+}
+.Los:hover .contenidoNoticia{
+    opacity: 1;
+}
+.card{
+    position: relative;
+    overflow: hidden;
+}
+.card img{
+    width: 100%;
+    display: block;
+}
+.piePagina{
+    background-color: #c6ced3;
+    color: #121956;
+    font-weight: bold;
+}
+.contenidoLogin{
+    width: 50%;
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px #0000001a;
+}
+#mapa{
+    font-family: Helvetica;
+    text-align: center;
+    color: #121956;
+    display: block;
+    margin: 20px auto; 
+}
+#acuerdoLocker{
+    width: 100%;
+    margin: 0 auto;
+    margin-bottom: 80px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 900px;
+}
+#acuerdoLockerEspera{
+    width: 100%;
+    margin: 0 auto;
+    margin-bottom: 80px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 900px;
+    margin-top: 30px;
+}
+.lista{
+    text-align: justify;
+}
+.errorPHP{
+    color: red;
+}
+html, body{
+    height: 100%;
+    margin: 0;
+}
+body{
+    display: flex;
+    flex-direction: column;
+}
+#imagenLogin{
+    text-align: center;
+    margin-top: 80px;
+    margin-bottom: 33px;
+}
+#contenidoMensajeEspera{
+    margin: 0 auto;
+    font-weight: bold;
+    background-color: greenyellow;
+    max-width: 70%;
+    text-align: center;
+}
+#subirPDF{
+    width: 100%;
+    margin: 0 auto;
+    margin-bottom: 80px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 900px;
+    margin-top: 23px;
+    margin-bottom: 150px;
+}
+#contenidoListaEspera{
+    margin: 0 auto;
+    text-align: center;
+    font-weight: bold;
+    max-width: 100%;
+    color: rgb(255, 0, 0);
+}
+.table{
+    max-width: 80%;
+}
+#anuncioEsperaAsignacion{
+    margin: 0 auto;
+    text-align: center;
+    font-weight: bold;
+    max-width: 100%;
+    color: rgb(255, 123, 0);
+}
+.footer{
+    margin-top: auto; 
+}

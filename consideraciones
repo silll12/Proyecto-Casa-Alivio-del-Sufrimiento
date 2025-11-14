@@ -1,0 +1,89 @@
+ALTER TABLE solicitud AUTO_INCREMENT=1;
+
+Errores y pendientes:
+
+Al ingresar por primera vez (si es renovación), se ejecuta la actualización de la solicitud y el casillero, lo cual debe ocurrir solamente si el usuario ingresa después del tiempo estipulado (3 minutos). ARREGLADO.
+
+No se actualiza la solicitud si el usuario ingresa después del tiempo estipulado si no sube su pago (renovación), debe colocarse el campo de locker como NULL si el usuario es mandado a lista de espera. ARREGLADO.
+
+Al ingresar cuando se subió el pago (en renovación), vuelve a mandar a la página para subir el pago, pero debe mandar a la página que genera el acuse. ARREGLADO.
+
+Notificar a usuarios que ya no hay disponibilidad (en su inicio de sesión). Arreglar la redirección de la lista de espera. ARREGLADO.
+
+Asignar casilleros por el admin y actualizar las solicitudes. HECHO.
+
+Pantalla de operaciones CRUD. HECHO.
+
+Al haber las solicitudes indicadas, el sistema inserta una solicitud en lista de espera y otra dependiendo el tipo de trámite Error: cambios hechos en un archivo que no es. ARREGLADO.
+
+Controlar los acceso del admin y el alumno (el alumno puede acceder al admin si tiene una sesión abierta). Verificar sesión del alumno con la boleta y la del admin con el usuario (eliminar variable de sesión del login de alumno). ARREGLADO.
+
+Al subir el pdf del pago (primera vez), la solicitud se actualiza a asignado pero el locker no se asigna (asignar primero por el admin). Se arregla al realizar la asignación manual del admin. ARREGLADO.
+
+Al subir el pago (primera vez), el usuario accede de nuevo al form de subir el pago, debe acceder al php de generarAcuse. Error: No se sube el pago por la variable de sesión de usuario eliminada en el login de alumno. ARREGLADO.
+
+Las actualizaciones al asignar un casillero no se realizan correctamente (no se asigna casillero al alumno ni se cambia el estatus de la solicitud). Error: falta el name del option dentro del select. ARREGLADO.
+
+Controlar los accesos a las carpetas (restringir el acceso desde el navegador). ARREGLADO.
+
+Cuando un alumno está en lista de espera, debe desplazarse hasta abajo de la tabla. Los de lista de espera se deberán ordenar según su fecha de registro. ARREGLADO.
+
+Los alumnos se listan en el orden en que se registraron, pero no se ordenan por estatura. Posible solución: Filtrar los lockers según la estatura del alumno (reutilizar código anterior); mostrar en dos grupos: primero los que miden de 160 para abajo, después los que miden de 161 para arriba (hacer dos grupos, como con los de lista de espera, y ambos grupos mostrarlos ordenados del más antiguo al más reciente). ARREGLADO.
+
+Al validar el formato de los datos ingresados al actualizar el alumno, los errores no se marcan con las clases en cuestión (marcar input en rojo y eliminar texto de error). Pasar el script a la misma página. ARREGLADO.
+
+Se marcan errores en rojo, pero al cerrar el modal y volverlo a abrir, el modal de queda con los errores marcados. Colocar un onclick en el botón de salir que limpie los errores del form del modal. ARREGLADO.
+
+Cambiar el tipo de modal, pues al cerrar el modal sin usar el botón con el onclick, los errores marcados en rojo siguen apareciendo. Colocar modal con el clic fuera bloqueado. ARREGLADO.
+
+El modal de editar alumno envía los datos pero no se realizan las actualizaciones en la base de datos. Cambiar disabled por readonly en el campo de la boleta del form del modal. ARREGLADO.
+
+Redirigir a la página correspondiente si el alumno está en lista de espera. ARREGLADO.
+
+Modificar pantalla del admin para la asignación de casilleros. ARREGLADO.
+
+Programar el botón de editar alumno para que se realicen las actualizaciones en la base de datos. ARREGLADO.
+
+Modificar el texto de 'Bienvenido' a 'Bienvenid@' en todas las ventanas que lo usan. ARREGLADO.
+
+Si el alumno aún está en espera de respuesta, al ir al inicio y luego volver a responsabilidades, desaparece el anuncio de que está en espera. ARREGLADO.
+
+Al eliminar un alumno con locker asignado, no se actualiza el estatus del locker en la tabla casillero. ARREGLADO.
+
+Después de los dos minutos, si es de primera vez, debe ingresar al pdf para subir el pago (si ya tiene casillero asignado). Si no lo tiene e ingresa, mandar a lista de espera. Se redirecciona a la página correcta, pero no se modifica nada en la base de datos. ARREGLADO.
+
+Controlas las pantallas a las que puede acceder el alumno dependiendo el estatus de su solicitud y el tipo de trámite que realizó (todos los escenarios posibles). ARREGLADO.
+
+Mostrar los nombres de los pdf en el modal del registro (admin y alumno). ARREGLADO.
+
+Al estar en lista de espera de primeraVez, no se elimina mi locker. ARREGLADO.
+
+Mejorar la ER del correo para validar los 4 dígitos antes del arroba. ARREGLADO.
+
+Al momento de eliminar una solicitud, reanudar el conteo del incremental en el número correspondiente. ARREGLADO.
+
+Al momento de eliminar un alumno, eliminar también todos los PDF que ha subido. ARREGLADO.
+
+En el modal de editar alumno, agregar lo de subir el PDF de horario y credencial para actualizarlo. ARREGLADO.
+
+No se carga la parte de jquery en los forms de registro (admin y alumno). ARREGLADO.
+
+Modificar casillas de verificación de radio por un check (acuerdoUsoLocker.php). ARREGLADO.
+
+Agregar casilla de verificación para los de renovación antes de generar acuse y ocultarlo si es la segunda vez que ingresa para solo permitirle generar su acuse. ARREGLADO..
+
+Modificar la impresión de los acentos en el PDF. ARREGLADO.
+
+Eliminar el alert de la validación del form de registro de alumno del admin. ARREGLADO.
+
+Modificar la expresión regular de validación de usuario. ARREGLADO.
+
+Modificar el form de registro de alumno (alumno y admin) y el de editar alumno (admin) para especificar el formato del usuario y la contraseña que se debe ingresar. ARREGLADO.
+
+Agregar las pantallas para mostrar los errores en los scripts que procesan datos. ARREGLADO.
+
+En el form de actualización no se verifica que el usuario que se ingresa no pertenece a ningún otro alumno. ARREGLADO.
+
+El form se envía al dar Enter estando en un input, y se redirige a inicio si se da Enter fuera del form. ARREGLADO.
+
+Los form de login no validan con expresiones regulares, se envía el form directamente. No funciona el script de JS. Separar el JS de los login en otro archivo. ARREGLADO.
